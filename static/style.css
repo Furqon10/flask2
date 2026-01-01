@@ -1,0 +1,118 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fa;
+}
+
+.container {
+    width: 80%;
+    margin: 40px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 14px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #1e3a8a;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table thead {
+    background: #2563eb;
+    color: white;
+}
+
+table th, table td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+table tr:nth-child(even) {
+    background: #f2f2f2;
+}
+
+/* BUTTON STYLE */
+.btn-edit {
+    padding: 6px 12px;
+    background-color: #4CAF50;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.btn-delete {
+    padding: 6px 12px;
+    background-color: #E53935;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+
+/* FORM EDIT USER */
+.form-container {
+    max-width: 450px;
+    margin-top: 50px;
+}
+
+.edit-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+.form-group label {
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #1e40af;
+}
+
+.edit-form input {
+    padding: 10px;
+    border: 1px solid #94a3b8;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.btn-save {
+    padding: 10px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.btn-save:hover {
+    background: #1e4ed8;
+}
+
+.btn-back {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 12px;
+    background: #64748b;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.btn-back:hover {
+    background: #475569;
+}

@@ -1,0 +1,29 @@
+# --- GITIGNORE KHUSUS PYTHON / FLASK ---
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment (Folder env lu)
+venv/
+env/
+.env
+
+# Database Lokal (Jangan diupload, nanti nimpa data server)
+*.db
+*.sqlite3
+sigi_users.db
+
+# Flask stuff
+instance/
+.webassets-cache
+
+# Model AI (Opsional: Kalau file .h5 lu gede banget >100MB, 
+# GitHub bakal nolak. Kalau kecil <100MB, boleh dihapus tanda pagarnya)
+# *.h5
+# *.pkl
+
+# Editor settings
+.vscode/
+.idea/

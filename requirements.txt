@@ -1,0 +1,10 @@
+Flask
+Flask-Cors
+Flask-JWT-Extended
+Flask-SQLAlchemy
+passlib
+nltk
+tensorflow
+numpy
+Pillow
+werkzeug
